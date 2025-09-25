@@ -4,8 +4,9 @@ line 2 changed remotely
 last line changed locally
 ### This is a REMOTE change :O
 
-# My Recipe
-### Ingredients overview
+# Bolón de Verde
+### Serving suggestions
+Great with coffee or a fried egg.
 
 ## Ingredients
 
