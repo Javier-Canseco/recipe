@@ -14,3 +14,5 @@ last line changed locally
 - 2 to 3 tablespoons butter or oil
 - Salt and black pepper
 
+This **Bolón de Verde** is *melty* inside and *golden* outside. Optional add ins: *bacon*, *fried egg*, *lime*, *hot sauce*.
+
