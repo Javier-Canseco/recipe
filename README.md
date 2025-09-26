@@ -3,3 +3,18 @@ Bolón de Verde is a traditional Ecuadorian comfort food made from mashed green 
 line 2 changed remotely
 last line changed locally
 ### This is a REMOTE change :O
+
+# Bolón de Verde
+### Serving suggestions
+Great with coffee or a fried egg.
+
+## Ingredients
+
+- 2 green plantains
+- 1 cup crumbled queso fresco or mozzarella
+- 2 to 3 tablespoons butter or oil
+- Salt and black pepper
+
+This **Bolón de Verde** is *melty* inside and *golden* outside. Optional add ins: *bacon*, *fried egg*, *lime*, *hot sauce*.
+
+![Bolón de Verde](recipe.jpg)
